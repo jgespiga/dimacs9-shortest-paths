@@ -1,0 +1,7 @@
+__pycache__
+.vscode
+
+# Posibles nombres para el fichero de salida
+out
+solution
+sol
